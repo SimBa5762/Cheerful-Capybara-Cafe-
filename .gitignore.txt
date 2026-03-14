@@ -1,0 +1,38 @@
+# Папки
+.vs/
+bin/
+obj/
+packages/
+
+# Файли
+*.user
+*.suo
+*.tmp
+*.log
+*.cache
+*.pdb
+*.exe
+*.dll
+
+# Інші
+Thumbs.db
+
+# Папки
+.vscode/
+node_modules/  # Якщо використовуєте Node.js
+
+# Файли
+*.code-workspace
+
+# Тимчасові файли
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Логи
+*.log
+
+# ОС
+.DS_Store  # macOS
+Thumbs.db  # Windows

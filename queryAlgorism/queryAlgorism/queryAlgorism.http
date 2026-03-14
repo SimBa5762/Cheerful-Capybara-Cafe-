@@ -1,0 +1,6 @@
+@queryAlgorism_HostAddress = http://localhost:5037
+
+GET {{queryAlgorism_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
