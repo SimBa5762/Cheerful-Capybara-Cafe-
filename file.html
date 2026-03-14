@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <div class="control-panel">
+
+    </div>
+    <canvas id="simulation-panel">
+        
+    </canvas> -->
+<div class="controls">
+    <button onclick="spawnCustomer(3, 'Звичайний', '🔵')">+ Звичайний</button>
+    <button onclick="spawnCustomer(2, 'VIP', '🟡')">+ VIP Клієнт</button>
+    <button onclick="spawnCustomer(1, 'Екстрений', '🔴', true)">+ Екстрений</button>
+    <button onclick="startBtn()">Почати</button>
+    <button onclick="pauseBtn()">Пауза</button>
+    <button onclick="stopBtn()">Зупинити</button>
+    <div class="time-btn">
+        <button onclick="changeTime(1000)">x1</button>
+        <button onclick="changeTime(2000)">x2</button>
+        <button onclick="changeTime(3000)">x3</button>
+    </div>
+</div>
+    <div class="cafe-shop">
+    <div class="bar-counter">
+        <div class="barista">Бариста</div>
+        <div id="serving-spot" class="serving-spot">
+            </div>
+    </div>
+
+    <div class="queue-path">
+        <div id="queue-line" class="queue-line">
+            <div id="critical"></div>
+            <div id="margo"></div>
+        </div>
+        <div class="door">Вхід</div>
+    </div>
+</div>
+
+
+    
+<script src="sim-panel-design.js"></script>
+</body>
+</html>
+
